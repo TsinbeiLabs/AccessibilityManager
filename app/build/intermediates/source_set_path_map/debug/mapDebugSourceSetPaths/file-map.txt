@@ -1,0 +1,7 @@
+com.tsinbei.accessibilitymanager.app-pngs-0 E:\Temp\opencode\AccessibilityManager\app\build\generated\res\pngs\debug
+com.tsinbei.accessibilitymanager.app-resValues-1 E:\Temp\opencode\AccessibilityManager\app\build\generated\res\resValues\debug
+com.tsinbei.accessibilitymanager.app-packageDebugResources-2 E:\Temp\opencode\AccessibilityManager\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.tsinbei.accessibilitymanager.app-packageDebugResources-3 E:\Temp\opencode\AccessibilityManager\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.tsinbei.accessibilitymanager.app-debug-4 E:\Temp\opencode\AccessibilityManager\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.tsinbei.accessibilitymanager.app-debug-5 E:\Temp\opencode\AccessibilityManager\app\src\debug\res
+com.tsinbei.accessibilitymanager.app-main-6 E:\Temp\opencode\AccessibilityManager\app\src\main\res
